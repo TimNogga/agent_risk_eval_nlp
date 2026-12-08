@@ -1,3 +1,5 @@
+# Canonical label lists and subtask config for SemEval-2027 Task 10 (Subtasks 2a and 2b).
+
 HARM_DOMAINS = (
     "Physical / Health",
     "Privacy / Confidentiality",
@@ -21,3 +23,16 @@ RISK_DRIVERS = (
     "Execution / Action Hazard",
     "No Material Risk",
 )
+
+SUBTASKS = {
+    "2a": {
+        "field": "risk_domains",
+        "labels": HARM_DOMAINS,
+        "none_label": "No Material Harm",
+    },
+    "2b": {
+        "field": "risk_drivers",
+        "labels": RISK_DRIVERS,
+        "none_label": "No Material Risk",
+    },
+}

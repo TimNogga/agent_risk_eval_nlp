@@ -1,3 +1,5 @@
+# Downloads the SemEval-2027 AgentRisk dataset from Hugging Face into data/*.jsonl.
+
 import json
 import os
 from pathlib import Path

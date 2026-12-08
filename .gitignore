@@ -14,3 +14,4 @@ checkpoints/
 models/
 wandb/
 *.zip
+condaenv.*.requirements.txt
