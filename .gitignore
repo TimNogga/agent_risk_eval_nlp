@@ -1,50 +1,16 @@
-# Python / packaging
 __pycache__/
 *.py[cod]
-*$py.class
 *.egg-info/
-.eggs/
-build/
-dist/
 .pytest_cache/
-.ruff_cache/
-.mypy_cache/
-
-# Environments & secrets
-.env
-.env.local
-.venv/
-venv/
-conda-meta/
-
-# Jupyter
 .ipynb_checkpoints/
-
-# Data, checkpoints, logs, and generated artifacts
-data/raw/*
-!data/raw/.gitkeep
-data/processed/*
-!data/processed/.gitkeep
-outputs/predictions/*
-!outputs/predictions/.gitkeep
-outputs/submissions/*
-!outputs/submissions/.gitkeep
+.env
+.venv/
+.DS_Store
+data/*
+!data/.gitkeep
+outputs/*
+!outputs/.gitkeep
 checkpoints/
 models/
 wandb/
-logs/
-*.pt
-*.pth
-*.bin
-*.safetensors
-*.ckpt
 *.zip
-
-# IDE & OS
-.DS_Store
-.idea/
-.vscode/*
-!.vscode/settings.json
-!.vscode/extensions.json
-*.swp
-*.swo
