@@ -1,0 +1,14 @@
+project:
+  name: agent-risk-eval
+  shared_task: SemEval-2027 Task 10 (AgentRisk)
+  hf_dataset: AgentRisk/agentrisk-data-2027
+
+seed: 42
+device: auto  # auto | mps | cuda | cpu
+
+paths:
+  raw_data_dir: data/raw
+  processed_data_dir: data/processed
+  predictions_dir: outputs/predictions
+  submissions_dir: outputs/submissions
+  checkpoints_dir: checkpoints

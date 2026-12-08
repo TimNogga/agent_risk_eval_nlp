@@ -1,0 +1,10 @@
+# Optional Linux / Ubuntu NVIDIA GPU extras (install after activating `agent-risk-eval`):
+#   pip install -r requirements-gpu.txt
+#
+# Quantized fine-tuning (QLoRA / 4-bit / 8-bit) and tensor utilities:
+bitsandbytes>=0.44
+einops>=0.8
+tensorboard>=2.17
+#
+# Optional high-throughput local LLM inference (uncomment on Ubuntu NVIDIA GPUs with CUDA 12.x):
+# vllm>=0.6

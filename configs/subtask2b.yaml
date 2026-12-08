@@ -1,0 +1,16 @@
+subtask: 2b
+name: Risk Driver Classification
+prediction_key: risk_drivers
+primary_metric: mean_jaccard
+higher_is_better: true
+min_labels: 1
+max_labels: 2
+exclusive_none_label: No Material Risk
+
+model:
+  backbone: microsoft/deberta-v3-base
+  max_length: 1024
+  batch_size: 8
+  learning_rate: 2.0e-5
+  num_epochs: 6
+  threshold: 0.45
